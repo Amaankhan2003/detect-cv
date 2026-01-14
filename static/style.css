@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #ff00cc, #333399);
+    animation: bgPulse 6s infinite alternate;
+    color: white;
+    text-align: center;
+}
+
+@keyframes bgPulse {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+.neon-bg {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 3.2rem;
+    color: #00ffea;
+    text-shadow: 0 0 15px #00ffea, 0 0 30px #ff00cc;
+}
+
+.tagline {
+    font-size: 1.3rem;
+    color: #ffea00;
+    margin-bottom: 20px;
+}
+
+.video-frame {
+    display: inline-block;
+    padding: 15px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #00ffcc, #ff00cc, #ffff00);
+    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+}
+
+.video-frame img {
+    border-radius: 20px;
+    width: 640px;
+}
+
+.credits {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #ffffffcc;
+}

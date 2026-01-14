@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emotion Detector AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="neon-bg">
+    <h1>🔥 Emotion Blaster AI 🔥</h1>
+    <p class="tagline">Live Face Emotion Detection</p>
+
+    <div class="video-frame">
+        <img src="{{ url_for('video_feed') }}">
+    </div>
+
+    <div class="credits">
+        AI • OpenCV • Deep Learning
+    </div>
+</div>
+
+</body>
+</html>
